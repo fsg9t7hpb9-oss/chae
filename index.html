@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Chaewon Creative Archive</title>
+<meta name="description" content="귀여운 것을 더 정교하게, 감성적인 것을 더 선명하게. 채원의 크리에이티브 아카이브." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0612; --card:#1a0f29; --border:#2d1f47;
+    --fg:#f5eaff; --muted:#a89bc4;
+    --pink:#ff3da6; --purple:#a855f7; --cyan:#22d3ee;
+  }
+  html,body{background:var(--bg);color:var(--fg);font-family:'Inter','Gowun Batang',system-ui,sans-serif;}
+  .text-gradient-neon{background:linear-gradient(135deg,#ff3da6,#a855f7 50%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .bg-gradient-neon{background:linear-gradient(135deg,#ff3da6,#a855f7 50%,#22d3ee);}
+  .border-glow{border-color:rgba(168,85,247,.4);}
+  .shadow-glow{box-shadow:0 0 40px -10px rgba(168,85,247,.45);}
+  .shadow-glow-pink{box-shadow:0 0 30px -5px rgba(255,61,166,.6);}
+  .bg-card{background:rgba(26,15,41,.7);}
+  .text-muted{color:var(--muted);}
+  .text-neon-pink{color:var(--pink);} .text-neon-purple{color:var(--purple);} .text-neon-cyan{color:var(--cyan);}
+  .bg-neon-pink{background:var(--pink);} .bg-neon-purple{background:var(--purple);} .bg-neon-cyan{background:var(--cyan);}
+  ::selection{background:rgba(255,61,166,.4);}
+  .fade-up{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease;}
+  .fade-up.in{opacity:1;transform:none;}
+  details>summary{list-style:none;cursor:pointer;}
+  details>summary::-webkit-details-marker{display:none;}
+  details[open] .chev{transform:rotate(180deg);}
+  .chev{transition:transform .2s;}
+</style>
+</head>
+<body class="antialiased">
+
+<header class="sticky top-0 z-50 backdrop-blur-xl bg-black/40 border-b" style="border-color:var(--border)">
+  <nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="#top" class="font-semibold tracking-tight text-gradient-neon text-lg">Chaewon ✦</a>
+    <ul class="flex items-center gap-1 sm:gap-2 text-sm">
+      <li><a href="#about" class="px-3 py-2 rounded-full text-muted hover:text-white transition">About</a></li>
+      <li><a href="#deuri" class="px-3 py-2 rounded-full text-muted hover:text-white transition">Deuri</a></li>
+      <li><a href="#works" class="px-3 py-2 rounded-full text-muted hover:text-white transition">Works</a></li>
+      <li><a href="#contact" class="px-3 py-2 rounded-full text-muted hover:text-white transition">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="relative overflow-hidden">
+  <div class="absolute inset-0 -z-10 pointer-events-none">
+    <div class="absolute top-20 -left-32 w-96 h-96 rounded-full bg-neon-purple opacity-30 blur-[120px]"></div>
+    <div class="absolute top-60 right-0 w-[28rem] h-[28rem] rounded-full bg-neon-pink opacity-20 blur-[140px]"></div>
+    <div class="absolute bottom-0 left-1/3 w-80 h-80 rounded-full bg-neon-cyan opacity-20 blur-[120px]"></div>
+  </div>
+  <div class="max-w-5xl mx-auto px-6 pt-24 pb-32 sm:pt-32 sm:pb-40 text-center">
+    <div class="fade-up inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-glow bg-card text-xs text-muted mb-8">
+      ✦ Chaewon Creative Archive
+    </div>
+    <h1 class="fade-up text-5xl sm:text-7xl font-bold tracking-tight leading-[1.1]">
+      귀여운 것을<br/>
+      <span class="text-gradient-neon">더 정교하게,</span><br/>
+      감성적인 것을 <span class="text-gradient-neon">더 선명하게</span>
+    </h1>
+    <p class="fade-up mt-8 max-w-xl mx-auto text-base sm:text-lg text-muted leading-relaxed">
+      안녕하세요. 저는 일상의 작은 취향을 이미지, 캐릭터, 브랜드 감각으로 풀어내는 채원입니다.
+      오래 보고 싶은 장면과 섬세한 디테일을 좋아합니다.
+    </p>
+    <div class="fade-up mt-10 flex flex-wrap items-center justify-center gap-3">
+      <a href="#works" class="bg-gradient-neon text-white shadow-glow-pink rounded-full px-7 h-12 inline-flex items-center font-medium hover:opacity-90">작업 감각 보기</a>
+      <a href="#deuri" class="rounded-full px-7 h-12 inline-flex items-center border border-glow bg-card hover:bg-black/40">드리 소개 보기</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-28 sm:py-36">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="fade-up mb-14 text-center">
+      <p class="text-xs uppercase tracking-[0.3em] text-neon-pink mb-3">About Chaewon</p>
+      <h2 class="text-3xl sm:text-5xl font-bold tracking-tight">제가 좋아하는 <span class="text-gradient-neon">네 가지 결</span></h2>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-5">
+      <div class="fade-up p-7 rounded-3xl bg-card border border-glow hover:shadow-glow transition">
+        <div class="w-12 h-12 rounded-2xl bg-gradient-neon flex items-center justify-center mb-5 shadow-glow-pink text-xl">👁️</div>
+        <h3 class="text-xl font-semibold mb-2">디테일 중심</h3>
+        <p class="text-muted leading-relaxed">한 끗의 차이를 만드는 작은 요소들. 시선이 머무는 자리를 정성껏 다듬습니다.</p>
+      </div>
+      <div class="fade-up p-7 rounded-3xl bg-card border border-glow hover:shadow-glow transition">
+        <div class="w-12 h-12 rounded-2xl bg-gradient-neon flex items-center justify-center mb-5 shadow-glow-pink text-xl">✨</div>
+        <h3 class="text-xl font-semibold mb-2">귀여움의 완성도</h3>
+        <p class="text-muted leading-relaxed">그저 귀여운 것을 넘어, 정교하고 단단한 매력을 가진 결과물을 지향합니다.</p>
+      </div>
+      <div class="fade-up p-7 rounded-3xl bg-card border border-glow hover:shadow-glow transition">
+        <div class="w-12 h-12 rounded-2xl bg-gradient-neon flex items-center justify-center mb-5 shadow-glow-pink text-xl">📦</div>
+        <h3 class="text-xl font-semibold mb-2">패키지 감각</h3>
+        <p class="text-muted leading-relaxed">콘셉트, 컬러, 마감재, 스토리. 손에 잡히는 모든 순간을 디자인합니다.</p>
+      </div>
+      <div class="fade-up p-7 rounded-3xl bg-card border border-glow hover:shadow-glow transition">
+        <div class="w-12 h-12 rounded-2xl bg-gradient-neon flex items-center justify-center mb-5 shadow-glow-pink text-xl">☀️</div>
+        <h3 class="text-xl font-semibold mb-2">따뜻한 이미지</h3>
+        <p class="text-muted leading-relaxed">차가운 미래보다 다정한 빛을. 보는 사람을 안아주는 톤을 좋아합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TASTE -->
+<section class="py-28 sm:py-36">
+  <div class="max-w-5xl mx-auto px-6 text-center">
+    <div class="fade-up">
+      <p class="text-xs uppercase tracking-[0.3em] text-neon-cyan mb-3">My Taste</p>
+      <h2 class="text-3xl sm:text-5xl font-bold tracking-tight mb-12">취향을 이루는 <span class="text-gradient-neon">키워드</span></h2>
+    </div>
+    <div class="flex flex-wrap justify-center gap-3">
+      <span class="fade-up px-5 py-2.5 rounded-full border border-glow bg-card text-sm font-medium hover:shadow-glow-pink transition"># Cute but Refined</span>
+      <span class="fade-up px-5 py-2.5 rounded-full border border-glow bg-card text-sm font-medium hover:shadow-glow-pink transition"># Figure Design</span>
+      <span class="fade-up px-5 py-2.5 rounded-full border border-glow bg-card text-sm font-medium hover:shadow-glow-pink transition"># Package Mood</span>
+      <span class="fade-up px-5 py-2.5 rounded-full border border-glow bg-card text-sm font-medium hover:shadow-glow-pink transition"># Ghibli Warmth</span>
+      <span class="fade-up px-5 py-2.5 rounded-full border border-glow bg-card text-sm font-medium hover:shadow-glow-pink transition"># Detail Lover</span>
+      <span class="fade-up px-5 py-2.5 rounded-full border border-glow bg-card text-sm font-medium hover:shadow-glow-pink transition"># With Deuri</span>
+    </div>
+  </div>
+</section>
+
+<!-- DEURI -->
+<section id="deuri" class="py-28 sm:py-36">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="fade-up text-center mb-14">
+      <p class="text-xs uppercase tracking-[0.3em] text-neon-pink mb-3">Meet Deuri</p>
+      <h2 class="text-3xl sm:text-5xl font-bold tracking-tight">나의 뮤즈, <span class="text-gradient-neon">드리</span></h2>
+    </div>
+    <div class="fade-up rounded-[2rem] bg-card border border-glow shadow-glow p-8 sm:p-12">
+      <div class="grid md:grid-cols-[auto_1fr] gap-10 items-center">
+        <div class="relative mx-auto">
+          <div class="absolute inset-0 bg-gradient-neon blur-2xl opacity-50 rounded-full"></div>
+          <div class="relative w-44 h-44 rounded-full bg-gradient-neon flex items-center justify-center text-7xl shadow-glow-pink">🐕</div>
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold mb-2">Deuri · 드리</h3>
+          <p class="text-muted leading-relaxed mb-6">긴 다리와 허리, 작은 얼굴, 얼굴과 발과 꼬리 끝에만 있는 보송한 털이 트레이드마크. 낯선 곳에선 살짝 소심하지만 집에서는 누구보다 호기심 많은 작은 친구입니다.</p>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-black/40 border" style="border-color:var(--border)">
+              <div class="w-9 h-9 rounded-xl bg-gradient-neon flex items-center justify-center">🎂</div>
+              <div><div class="text-[11px] uppercase tracking-wider text-muted">출생</div><div class="text-sm font-medium">2024년생</div></div>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-black/40 border" style="border-color:var(--border)">
+              <div class="w-9 h-9 rounded-xl bg-gradient-neon flex items-center justify-center">📅</div>
+              <div><div class="text-[11px] uppercase tracking-wider text-muted">생일</div><div class="text-sm font-medium">2월 10일</div></div>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-black/40 border" style="border-color:var(--border)">
+              <div class="w-9 h-9 rounded-xl bg-gradient-neon flex items-center justify-center">🐾</div>
+              <div><div class="text-[11px] uppercase tracking-wider text-muted">견종</div><div class="text-sm font-medium">차이니즈 크레스티드 독</div></div>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-2xl bg-black/40 border" style="border-color:var(--border)">
+              <div class="w-9 h-9 rounded-xl bg-gradient-neon flex items-center justify-center">😊</div>
+              <div><div class="text-[11px] uppercase tracking-wider text-muted">성격</div><div class="text-sm font-medium">집에선 활발, 밖에선 소심</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="py-28 sm:py-36">
+  <div class="max-w-3xl mx-auto px-6">
+    <div class="fade-up text-center mb-16">
+      <p class="text-xs uppercase tracking-[0.3em] text-neon-cyan mb-3">Creative Flow</p>
+      <h2 class="text-3xl sm:text-5xl font-bold tracking-tight">세 걸음의 <span class="text-gradient-neon">작업 흐름</span></h2>
+    </div>
+    <div class="relative">
+      <div class="absolute left-6 top-2 bottom-2 w-px opacity-50" style="background:linear-gradient(to bottom,#ff3da6,#a855f7,#22d3ee)"></div>
+      <div class="space-y-6">
+        <div class="fade-up relative pl-20">
+          <div class="absolute left-0 top-2 w-12 h-12 rounded-2xl bg-gradient-neon flex items-center justify-center shadow-glow-pink">👁️</div>
+          <div class="p-6 rounded-2xl bg-card border border-glow">
+            <div class="text-xs text-neon-pink font-mono mb-1">01</div>
+            <h3 class="text-lg font-semibold mb-1.5">관찰하기</h3>
+            <p class="text-muted text-sm leading-relaxed">일상에서 마음이 멈추는 장면, 색, 표정을 모읍니다. 감각의 원료가 되는 순간들.</p>
+          </div>
+        </div>
+        <div class="fade-up relative pl-20">
+          <div class="absolute left-0 top-2 w-12 h-12 rounded-2xl bg-gradient-neon flex items-center justify-center shadow-glow-pink">💡</div>
+          <div class="p-6 rounded-2xl bg-card border border-glow">
+            <div class="text-xs text-neon-pink font-mono mb-1">02</div>
+            <h3 class="text-lg font-semibold mb-1.5">콘셉트 만들기</h3>
+            <p class="text-muted text-sm leading-relaxed">수집한 인상에 이야기를 입혀 한 단어, 한 문장으로 정리해요. 결을 정합니다.</p>
+          </div>
+        </div>
+        <div class="fade-up relative pl-20">
+          <div class="absolute left-0 top-2 w-12 h-12 rounded-2xl bg-gradient-neon flex items-center justify-center shadow-glow-pink">🪄</div>
+          <div class="p-6 rounded-2xl bg-card border border-glow">
+            <div class="text-xs text-neon-pink font-mono mb-1">03</div>
+            <h3 class="text-lg font-semibold mb-1.5">다듬기</h3>
+            <p class="text-muted text-sm leading-relaxed">디테일의 밀도를 끌어올리는 시간. 작은 차이가 완성도를 만든다고 믿습니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKS -->
+<section id="works" class="py-28 sm:py-36">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="fade-up text-center mb-14">
+      <p class="text-xs uppercase tracking-[0.3em] text-neon-pink mb-3">Creative Works</p>
+      <h2 class="text-3xl sm:text-5xl font-bold tracking-tight">제가 만드는 <span class="text-gradient-neon">것들</span></h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="fade-up aspect-[3/4] p-6 rounded-3xl bg-card border border-glow hover:shadow-glow transition flex flex-col justify-between">
+        <div class="text-5xl">🎀</div><div><h3 class="font-semibold text-lg mb-1.5">Character Design</h3><p class="text-sm text-muted">성격이 담긴 캐릭터를 그려요.</p></div>
+      </div>
+      <div class="fade-up aspect-[3/4] p-6 rounded-3xl bg-card border border-glow hover:shadow-glow transition flex flex-col justify-between">
+        <div class="text-5xl">📦</div><div><h3 class="font-semibold text-lg mb-1.5">Figure Package</h3><p class="text-sm text-muted">쥐고 싶은 패키지를 설계해요.</p></div>
+      </div>
+      <div class="fade-up aspect-[3/4] p-6 rounded-3xl bg-card border border-glow hover:shadow-glow transition flex flex-col justify-between">
+        <div class="text-5xl">🌈</div><div><h3 class="font-semibold text-lg mb-1.5">Mood Visual</h3><p class="text-sm text-muted">한 장의 무드, 한 호흡의 색.</p></div>
+      </div>
+      <div class="fade-up aspect-[3/4] p-6 rounded-3xl bg-card border border-glow hover:shadow-glow transition flex flex-col justify-between">
+        <div class="text-5xl">✨</div><div><h3 class="font-semibold text-lg mb-1.5">Branding Ideas</h3><p class="text-sm text-muted">취향이 닮은 브랜드 결을 만듭니다.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="py-28 sm:py-36">
+  <div class="max-w-3xl mx-auto px-6">
+    <div class="fade-up text-center mb-12">
+      <p class="text-xs uppercase tracking-[0.3em] text-neon-cyan mb-3">Portfolio Preview</p>
+      <h2 class="text-3xl sm:text-5xl font-bold tracking-tight">살짝 들춰보는 <span class="text-gradient-neon">아카이브</span></h2>
+    </div>
+    <div class="space-y-3 fade-up">
+      <details class="rounded-2xl border border-glow bg-card px-5 py-1">
+        <summary class="py-5 flex justify-between items-center font-semibold">DEURI Figure Package <span class="chev">▾</span></summary>
+        <p class="text-muted leading-relaxed pb-5">드리의 매력을 담은 시그니처 피규어 패키지. 헤어리스 라인의 우아함과 보송한 디테일을 함께 살린 구성.</p>
+      </details>
+      <details class="rounded-2xl border border-glow bg-card px-5 py-1">
+        <summary class="py-5 flex justify-between items-center font-semibold">EVE Figure Box <span class="chev">▾</span></summary>
+        <p class="text-muted leading-relaxed pb-5">한 사람의 첫인상을 닮은 박스. 차분한 톤과 입체적인 마감으로 첫 만남의 설렘을 디자인했습니다.</p>
+      </details>
+      <details class="rounded-2xl border border-glow bg-card px-5 py-1">
+        <summary class="py-5 flex justify-between items-center font-semibold">NIKA Monotone Figure <span class="chev">▾</span></summary>
+        <p class="text-muted leading-relaxed pb-5">흑백 두 가지 색만으로 만든 무드. 단순함 속에서 표정의 결과 면의 흐름을 부각한 작업.</p>
+      </details>
+      <details class="rounded-2xl border border-glow bg-card px-5 py-1">
+        <summary class="py-5 flex justify-between items-center font-semibold">Deuri Animal Crossing Style <span class="chev">▾</span></summary>
+        <p class="text-muted leading-relaxed pb-5">동물의 숲 톤으로 재해석한 드리. 팬시한 컬러와 둥근 비율로 따뜻하고 귀엽게.</p>
+      </details>
+      <details class="rounded-2xl border border-glow bg-card px-5 py-1">
+        <summary class="py-5 flex justify-between items-center font-semibold">Bungeoppang Chef Deuri <span class="chev">▾</span></summary>
+        <p class="text-muted leading-relaxed pb-5">겨울 간식 셰프가 된 드리. 김이 모락모락 나는 붕어빵과 함께한 시즌 비주얼.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="py-28 sm:py-36">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="fade-up relative rounded-[2.5rem] p-10 sm:p-16 text-center overflow-hidden border border-glow bg-card shadow-glow">
+      <div class="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-neon-pink opacity-30 blur-3xl"></div>
+      <div class="absolute -bottom-24 -right-24 w-72 h-72 rounded-full bg-neon-cyan opacity-30 blur-3xl"></div>
+      <div class="relative">
+        <div class="text-3xl mb-6">💗</div>
+        <p class="text-2xl sm:text-4xl font-bold tracking-tight leading-snug">
+          <span class="text-gradient-neon">"귀여운 것도 더 정교하게,</span><br/>
+          <span class="text-gradient-neon">감성적인 것도 더 선명하게."</span>
+        </p>
+        <p class="mt-8 text-muted leading-relaxed max-w-xl mx-auto">저는 단순히 예쁜 이미지보다 성격, 취향, 이야기, 디테일이 살아있는 결과물을 좋아합니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-28 sm:py-36">
+  <div class="max-w-3xl mx-auto px-6 text-center">
+    <div class="fade-up">
+      <p class="text-xs uppercase tracking-[0.3em] text-neon-pink mb-3">Contact</p>
+      <h2 class="text-3xl sm:text-5xl font-bold tracking-tight mb-4">함께 <span class="text-gradient-neon">만들어요</span></h2>
+      <p class="text-muted mb-10">작은 협업도, 큰 프로젝트도 — 천천히 이야기 나누고 싶어요.</p>
+    </div>
+    <div class="fade-up flex flex-wrap justify-center gap-3">
+      <a href="mailto:hello@chaewon.archive" class="rounded-full h-12 px-6 inline-flex items-center border border-glow bg-card hover:bg-black/40">✉️ &nbsp;Email</a>
+      <a href="https://instagram.com" target="_blank" rel="noreferrer" class="rounded-full h-12 px-6 inline-flex items-center border border-glow bg-card hover:bg-black/40">📷 &nbsp;Instagram</a>
+      <a href="#works" class="rounded-full h-12 px-6 inline-flex items-center bg-gradient-neon text-white shadow-glow-pink hover:opacity-90">Portfolio ↗</a>
+    </div>
+  </div>
+  <footer class="mt-24 border-t" style="border-color:var(--border)">
+    <div class="max-w-6xl mx-auto px-6 py-8 text-center text-xs text-muted">
+      © <span id="yr"></span> Chaewon Creative Archive · Made with 💗 & Deuri 🐾
+    </div>
+  </footer>
+</section>
+
+</main>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{rootMargin:'-60px'});
+  document.querySelectorAll('.fade-up').forEach((el,i)=>{ el.style.transitionDelay = (i%4*60)+'ms'; io.observe(el); });
+</script>
+</body>
+</html>
